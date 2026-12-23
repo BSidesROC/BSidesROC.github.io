@@ -10,10 +10,10 @@
 #  url: https://www.sumologic.com/
 #  image: SumoLogic_Logo_SumoBlue_RGB.svg
 #  level: 1
-#- name: ICR
-#  url: https://icr-team.com/
-#  image: icr.png
-#  level: 1
+- name: ICR
+  url: https://icr-team.com/
+  image: icr.png
+  level: 1
 #- name: ProcArch
 #  url: https://www.proarch.com/
 #  image: ProArch Logo-02.png
@@ -22,10 +22,10 @@
 #  url: https://www.uvcyber.com/
 #  level: 1
 #  image: Ultraviolet_Logo_Primary_RGB.png
-#- name: M&T Tech
-#  url: https://www.mtb.com/homepage/about-us
-#  level: 1
-#  image: MT_Tech_blk_digital.png
+- name: M&T Tech
+  url: https://www.mtb.com/homepage/about-us
+  level: 1
+  image: MT_Tech_blk_digital.png
 #- name: Frederick Ullman
 #  url: '#'
 #  level: 1
@@ -34,14 +34,14 @@
 #  url: https://www.rochester.edu/
 #  image: UR_Logo_Light.png
 #  level: 2
-#- name: OrbitalFire Cybersecurity
-#  url: https://orbitalfire.com/
-#  image: OrbitalFire_Logo_Horizontal_Color.png
-#  level: 3
-#- name: Hotiron Creative
-#  url: https://hotironcreative.com/logos
-#  level: 3
-#  image: HotironCreative_RGB_vector_WEB.svg
+- name: OrbitalFire Cybersecurity
+  url: https://orbitalfire.com/
+  image: OrbitalFire_Logo_Horizontal_Color.png
+  level: 3
+- name: Hotiron Creative
+  url: https://hotironcreative.com/logos
+  level: 3
+  image: HotironCreative_RGB_vector_WEB.svg
 #- name: Black Hills Information Security
 #  url: https://www.blackhillsinfosec.com/
 #  image: BHIS_TEXT.png
